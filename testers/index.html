@@ -76,8 +76,9 @@
     <li>A screen lock (PIN, pattern or password). ExpenseMY uses it to lock the app.</li>
     <li>At least one of these apps, with payment notifications turned on: <strong>MAE, CIMB OCTO, Touch 'n Go
       eWallet, Grab, Boost or Atome</strong>, or (new, Review first) <strong>MyPB, HLB Connect, allianceonline or
-      Alliance+</strong>. For the new bank apps, alerts arrive in Review; approve one and alerts in the same
-      format are recorded automatically after that. If you use one of them, a diagnostics export (Settings) helps
+      Alliance+</strong>. For the new bank apps, alerts arrive in Review with the amount and payee filled in when ExpenseMY can read
+      them; approve one with "Record this format automatically" ticked and alerts in the same format are recorded
+      automatically after that. If you use one of them, a diagnostics export (Settings) helps
       us add full support. Without any of these apps you can still look around with demo data (see section
       5).</li>
     <li>The Google account (Gmail) you use for the Play Store. Send it to Chai Chun so it can be added to the
@@ -112,8 +113,9 @@
       Turn on auto-start for ExpenseMY on the page that opens, then come back and confirm.</li>
     <li><strong>Lock it in Recent apps</strong> (Xiaomi, Redmi and POCO only). Open Recent apps, long-press
       ExpenseMY and choose the lock, so "Clear all" doesn't close it.</li>
-    <li><strong>Your legal name</strong> (optional). This is used only to recognise transfers to your own account.
-      You can skip it.</li>
+    <li><strong>Your legal name</strong> (optional). It is saved under My accounts and used only to recognise
+      transfers to your own accounts, which then do not count as spending. You can add more names later in
+      Settings &rarr; My accounts, or skip this.</li>
   </ol>
   <p>Tap <strong>Finish setup</strong>. You should see <strong>Listening</strong>. You can reopen Setup at any time
   from the top of Settings.</p>
@@ -121,7 +123,14 @@
   <h2>4. Everyday use</h2>
   <ul>
     <li>Pay as usual. A "Recorded" alert appears with buttons to pick a category straight away.</li>
-    <li>Alerts ExpenseMY isn't sure about go to the <strong>Review</strong> tab. Check them now and then.</li>
+    <li>Alerts ExpenseMY isn't sure about go to the <strong>Review</strong> tab. Each card shows the original alert
+      with the amount and payee filled in when ExpenseMY could read them. Check it and tap
+      <strong>Approve</strong>. Leave "Record this format automatically" ticked and the next alert in that format is
+      recorded for you; you can switch it off in Settings &rarr; Personal automatic rules.</li>
+    <li>ExpenseMY records only money you spend. Alerts about money you receive are skipped.</li>
+    <li>Transfers to your own accounts count as Self transfer, not spending. If ExpenseMY got one wrong, open it and
+      tap <strong>This is my own account</strong>.</li>
+    <li>Press and hold a transaction to select several, then delete them (with Undo) or change their category.</li>
     <li>Open a transaction and tap <strong>Split</strong> to count only your share of a shared bill.</li>
     <li>Add cash spending yourself with the <strong>Add</strong> button on the Transactions tab.</li>
   </ul>
